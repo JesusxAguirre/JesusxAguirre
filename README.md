@@ -1,5 +1,5 @@
 # 👋🏾 Hello World!, I'm Jesus:
-🔭 I’m currently working on A4agro.<br>💼 Looking for opportunities as a Flutter Developer or Backend Developer<br>🎓 Graduated in Computer Engineerin.<br>💻 Professional Experience: since 2022.<br>🌱 Learning: Mastering Flutter (it's awesome! 🚀) and backend architectures.<br>
+💼 Looking for opportunities as a Flutter Developer or Backend Developer<br>🎓 Graduated in Computer Engineerin.<br>💻 Professional Experience: since 2022.<br>🌱 Learning: Mastering Flutter (it's awesome! 🚀) and backend architectures.<br>
 
 
 ## 🌐 Socials:
